@@ -133,7 +133,7 @@ PROJECT_DIR = project_dir()
 # Reuse the assistant plugin's launcher + TCP client (its tools dir isn't a package).
 ASSISTANT_TOOLS = PROJECT_DIR / "addons" / "ivoyager_assistant" / "tools"
 sys.path.insert(0, str(ASSISTANT_TOOLS))
-from assistant_test import DEFAULT_PORT, AssistantClient, GodotLauncher  # noqa: E402
+from assistant_client import DEFAULT_PORT, AssistantClient, GodotLauncher  # noqa: E402
 from godot_executable import find_godot_executable                # noqa: E402
 
 CAPTURE_SCRIPT = "res://addons/tools/body_2d_icon_capture.gd"
