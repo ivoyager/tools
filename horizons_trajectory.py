@@ -446,7 +446,7 @@ def get_sim_data(gm_bodies, pos_queries, godot, project, refresh=False):
 
     if missing_gm or missing_pos:
         sys.path.insert(0, str(ASSISTANT_TOOLS))
-        from assistant_test import AssistantClient, GodotLauncher
+        from assistant_client import AssistantClient, GodotLauncher
         print(f"# querying sim: {len(missing_gm)} GM, {len(missing_pos)} positions "
               f"(launching {pathlib.Path(godot).name})...")
         launcher = GodotLauncher(godot, project, port=0)
