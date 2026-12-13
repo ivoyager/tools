@@ -5,9 +5,10 @@ This file documents changes to [tools](https://github.com/ivoyager/tools).
 File format follows [Keep a Changelog](https://keepachangelog.com/en/1.0.0/).
 
 
-## [v0.0.3] - UNRELEASED
 
-Under development using Godot 4.7.2.
+## [v0.2.3] - 2026-12-13
+
+Released using Godot 4.8.
 
 ### Changed
 * `horizons_trajectory.py`, `verify_trajectory.py` and `capture_body_icons.py` drive the sim through the members its classes declare (ivoyager_assistant's `describe`, `get` and `call`, by its `tools/assistant_client.py`), and convert by the declared `IVUnits` constants. This fixes trajectory positions and GMs read in meters as kilometers since the Planetarium's `METER` became 1.0.
@@ -43,4 +44,5 @@ Released using Godot 4.7.1. This release coincides with Core plugin release v0.2
 * Asset and data pipeline scripts moved here from the Planetarium project: spacecraft trajectories from NASA/JPL HORIZONS (see [TRAJECTORIES.md](TRAJECTORIES.md)), body models from a DEM or a measured shape model, Earth's roughness map, the Hipparcos star binaries, and equirectangular-to-cubemap baking. [README.md](README.md) indexes them.
 
 
+[v0.2.3]: https://github.com/ivoyager/tools/compare/v0.0.2...v0.2.3
 [v0.0.2]: https://github.com/ivoyager/tools/compare/v0.0.1...v0.0.2
